@@ -1,0 +1,37 @@
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* HTML & BODY */
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    position: relative;
+    background-color: #050113;
+}
+
+.cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    box-shadow: inset 0px 0px 10px 3px #ffb836;
+    border-radius: 50%;
+    height: 35px;
+    width: 35px;
+    transition: all 0.1s linear;
+    transform: translate(-50% , -50%);
+}
